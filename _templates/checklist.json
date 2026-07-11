@@ -1,0 +1,67 @@
+{
+  "phases": [
+    {
+      "id": 0,
+      "name": "Pre-sale / Budget",
+      "docs": [],
+      "events": [],
+      "gate": "Decision to proceed with clear economic model"
+    },
+    {
+      "id": 1,
+      "name": "Project Kickoff",
+      "docs": ["discovery_doc", "vision_doc", "stakeholders_doc", "feasibility_doc", "constraints_doc", "risk_register", "product_brief_doc"],
+      "events": ["kickoff_okrs_event"],
+      "gate": "Clear problem + user + economic viability confirmed"
+    },
+    {
+      "id": 2,
+      "name": "Requirements",
+      "docs": ["user_stories", "user_flows", "non_functional_reqs", "moscow_matrix", "dod"],
+      "events": ["story_refinement_workshop"],
+      "gate": "All MVP stories estimated and prioritized"
+    },
+    {
+      "id": 3,
+      "name": "Architecture & Design",
+      "docs": ["architecture_diagram", "erd", "api_contracts", "wireframes", "adrs", "security_plan"],
+      "events": ["architecture_review"],
+      "gate": "Architecture supports all MVP features without blocking tech debt"
+    },
+    {
+      "id": 4,
+      "name": "Planning",
+      "docs": ["mvp_roadmap", "prioritized_backlog", "effort_estimation", "operational_cost_estimation", "sprint_plan"],
+      "events": [],
+      "gate": "Realistic plan to reach MVP in time and budget"
+    },
+    {
+      "id": 5,
+      "name": "Iterative Development",
+      "docs": ["sprint_backlog", "changelog", "adrs", "test_cases"],
+      "events": ["daily_check", "sprint_review", "retrospective", "self_review_checklist"],
+      "gate": "MVP has all agreed features passing acceptance criteria"
+    },
+    {
+      "id": 6,
+      "name": "Testing & QA",
+      "docs": ["test_plan", "bug_register", "performance_report", "security_checklist_owasp"],
+      "events": ["beta_testing", "field_testing_hardware", "load_test"],
+      "gate": "Zero critical bugs, acceptable performance, satisfied beta users"
+    },
+    {
+      "id": 7,
+      "name": "Deploy & Launch",
+      "docs": ["deploy_runbook", "rollback_plan", "user_onboarding_guide", "pricing_doc", "l1_support_playbook", "privacy_policy_tos"],
+      "events": ["production_deploy", "post_launch_review_48h"],
+      "gate": "Users using the system, stable in production"
+    },
+    {
+      "id": 8,
+      "name": "Post-launch",
+      "docs": ["product_metrics", "v2_roadmap", "operations_runbook", "scalability_plan"],
+      "events": ["monthly_metrics_review", "user_interviews"],
+      "gate": "Retention exists, product justifies continuing to V2"
+    }
+  ]
+}

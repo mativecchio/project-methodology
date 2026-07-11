@@ -1,0 +1,50 @@
+# {{PROJECT_NAME}}
+
+## Project Identity
+
+**Name:** {{PROJECT_NAME}}
+**Type:** {{PROJECT_TYPE}}  <!-- own-b2c | own-b2b | client-fixed | client-tm | client-retainer -->
+**Description:** {{DESCRIPTION}}
+**Current State:** Phase {{STARTING_PHASE}} — {{PHASE_NAME}}
+
+## Business Model
+
+{{BUSINESS_MODEL}}
+
+## Tech Stack
+
+```
+{{TECH_STACK}}
+```
+
+## Key Features
+
+### MVP
+{{MVP_FEATURES}}
+
+### Future Versions
+- TBD based on MVP feedback
+
+## Methodology
+
+8-phase structured software engineering methodology.
+**Rule:** no phase advancement without passing the previous gate.
+
+| # | Phase | Status |
+|---|---|---|
+| 00 | Pre-sale / Budget | ⬜ |
+| 01 | Project Kickoff | ⬜ |
+| 02 | Requirements | ⬜ |
+| 03 | Architecture & Design | ⬜ |
+| 04 | Planning | ⬜ |
+| 05 | Iterative Development | ⬜ |
+| 06 | Testing & QA | ⬜ |
+| 07 | Deploy & Launch | ⬜ |
+| 08 | Post-launch | ⬜ |
+
+## Session Conventions
+
+- Respect the phase checklist: confirm deliverables before advancing
+- Each session: state which phase we're in and which items get completed
+- Gates are blockers: no advancement until green
+- Document architecture decisions as ADRs from Phase 03 onward

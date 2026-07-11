@@ -1,0 +1,34 @@
+{
+  "slug": "gps-tracking-moto",
+  "current_phase": 1,
+  "phases": {
+    "0": {
+      "status": "done",
+      "completed_at": "2026-06-25T00:00:00Z",
+      "gate_passed": true
+    },
+    "1": {
+      "status": "in_progress",
+      "started_at": "2026-06-25T00:00:00Z",
+      "gate_passed": false,
+      "checklist": {
+        "discovery_doc": false,
+        "vision_doc": false,
+        "stakeholders_doc": false,
+        "feasibility_doc": false,
+        "constraints_doc": false,
+        "risk_register": false,
+        "product_brief_doc": false,
+        "kickoff_okrs_event": false
+      }
+    },
+    "2": { "status": "pending" },
+    "3": { "status": "pending" },
+    "4": { "status": "pending" },
+    "5": { "status": "pending" },
+    "6": { "status": "pending" },
+    "7": { "status": "pending" },
+    "8": { "status": "pending" }
+  },
+  "updated_at": "2026-06-25T00:00:00Z"
+}

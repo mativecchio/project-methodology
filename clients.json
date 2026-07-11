@@ -1,0 +1,12 @@
+{
+  "active": "gps-tracking-moto",
+  "clients": [
+    {
+      "slug": "gps-tracking-moto",
+      "name": "App GPS para Motos Argentina",
+      "type": "own",
+      "created_at": "2026-06-25T00:00:00Z",
+      "path": "clients/gps-tracking-moto"
+    }
+  ]
+}

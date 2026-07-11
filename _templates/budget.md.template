@@ -1,0 +1,90 @@
+# Budget — {{PROJECT_NAME}}
+
+**Type:** {{PROJECT_TYPE}}
+**Created:** {{DATE}}
+**Last updated:** {{DATE}}
+
+---
+
+## Mode: {{BUDGET_MODE}}  <!-- own-project | client-project -->
+
+---
+
+<!-- OWN PROJECT MODE -->
+## Constraints (Own Project)
+
+| Item | Value |
+|---|---|
+| Available runway | {{RUNWAY_MONTHS}} months |
+| Monthly personal cost | ${{MONTHLY_COST}} USD |
+| Available hours/week | {{HOURS_PER_WEEK}} hrs |
+| Initial investment cap | ${{INVESTMENT_CAP}} USD |
+
+## Effort Estimate
+
+| Phase | Estimated weeks | Notes |
+|---|---|---|
+| 01 Kickoff | | |
+| 02 Requirements | | |
+| 03 Architecture | | |
+| 04 Planning | | |
+| 05 Development | | |
+| 06 Testing | | |
+| 07 Launch | | |
+| **Total** | | |
+
+## Cost Estimate
+
+| Item | Monthly | Total (MVP) |
+|---|---|---|
+| Personal cost | ${{MONTHLY_COST}} | |
+| VPS / infra | | |
+| SaaS / APIs | | |
+| Hardware (prototype) | — | |
+| **Total** | | |
+
+## Go / No-Go
+
+- [ ] Investment within cap?
+- [ ] Timeline within runway?
+- [ ] MVP scope achievable solo?
+
+**Decision:** TBD
+
+---
+
+<!-- CLIENT PROJECT MODE -->
+## Client Engagement
+
+| Item | Value |
+|---|---|
+| Client name | {{CLIENT_NAME}} |
+| Engagement type | {{ENGAGEMENT_TYPE}} <!-- fixed | time-and-materials | retainer --> |
+| Hourly rate | ${{HOURLY_RATE}} USD |
+| Estimated hours | {{ESTIMATED_HOURS}} hrs |
+| Contingency | {{CONTINGENCY_PCT}}% |
+| Payment milestones | {{PAYMENT_MILESTONES}} |
+
+## Fee Structure
+
+| Item | Value |
+|---|---|
+| Base fee | ${{BASE_FEE}} USD |
+| Contingency | ${{CONTINGENCY_AMOUNT}} USD |
+| **Total fee** | **${{TOTAL_FEE}} USD** |
+| Estimated cost | ${{ESTIMATED_COST}} USD |
+| **Margin** | **{{MARGIN_PCT}}%** |
+
+## Risk Flags
+
+- [ ] Margin ≥ 20%?
+- [ ] Scope clearly defined?
+- [ ] Payment terms agreed?
+
+**Decision:** TBD
+
+---
+
+## Notes
+
+{{NOTES}}

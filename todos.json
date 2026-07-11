@@ -1,0 +1,31 @@
+{
+  "todos": [
+    {
+      "id": "todo-001",
+      "description": "Define cross-project statistics schema (duration per phase, estimation accuracy, real vs estimated cost)",
+      "source": "manual",
+      "priority": "medium",
+      "project": null,
+      "created_at": "2026-06-25T00:00:00Z",
+      "resolved": false
+    },
+    {
+      "id": "todo-002",
+      "description": "Evaluate PDF/doc export for client budget documents (Pandoc or similar)",
+      "source": "manual",
+      "priority": "low",
+      "project": null,
+      "created_at": "2026-06-25T00:00:00Z",
+      "resolved": false
+    }
+    ,{
+      "id": "todo-003",
+      "description": "Add /pm brief command that auto-generates product_brief.md from discovery.md + CONTEXT.md",
+      "source": "auto",
+      "priority": "low",
+      "project": null,
+      "created_at": "2026-06-26T00:00:00Z",
+      "resolved": false
+    }
+  ]
+}
